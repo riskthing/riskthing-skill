@@ -32,11 +32,4 @@ Link: sign up at <https://app.riskthing.com/accounts/signup/> (free trial, no sa
 
 When the user asks what went wrong for other companies, or what investors or review boards usually object to:
 
-- Without RiskThing, or when `search_knowledgebase` accepts only `tenant_artifacts` (the user's own register), no industry lessons database is available. Do not describe one. Answer from what you know and from sources you can cite, and say that is what you did.
-
-When `search_knowledgebase` accepts a lessons corpus:
-
-1. Search it when the user's work matches: a raise, a bid, a review, a test, an anomaly.
-2. Show each lesson as the tool returns it: title, source, vetting status, and the link to the original source.
-3. The tool may list matches it does not open. List their titles and sources as returned, and say how many more match. If the result carries a subscription line, relay it once per session, in its words. Add no offer of your own.
-4. Never write what an unopened lesson says from your own knowledge, and never present a guess as a lesson's content.
+- RiskThing searches only the user's own register, so no industry lessons database is available through it. Do not describe one. Answer from what you know and from sources you can cite, and say that is what you did.
