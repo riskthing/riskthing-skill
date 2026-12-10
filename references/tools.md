@@ -69,7 +69,7 @@ The live schema is authoritative. Each grouped tool's selector enum lists its op
 | Payload `error.type="not_found"` or `"authority_denied"` | The item does not exist, is not visible to the user, or the user cannot do this to it | Check the id; do not retry |
 | JSON-RPC `-32602` with `data.allowed` | Wrong or missing selector value | Pick from `allowed` |
 | JSON-RPC `-32602` with `data.conflicting_fields` | Two selectors at once, such as `query` with `rank_by` | Send only one |
-| Payload `error.type="validation_failed"` with `error.fields.<name>[].code` | A field problem: `missing_required`, `invalid_format`, `invalid_enum`, or `corpus_not_implemented` | Fix the named field. For `corpus_not_implemented`, use `find_risks` or `find_mitigations` with `query`. |
+| Payload `error.type="validation_failed"` with `error.fields.<name>[].code` | A field problem: `missing_required`, `invalid_format`, or `invalid_enum` | Fix the named field. |
 | A timeout or dropped connection on a write | Unknown whether it landed | Resend with the same `_meta["riskthing/idempotency_key"]`. Never resend without the key. |
 
 Send each new write with a fresh idempotency key, such as a UUID. Reuse a key only to retry that same write.
